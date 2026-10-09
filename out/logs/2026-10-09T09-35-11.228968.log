@@ -1,0 +1,27 @@
+2026-10-09T09:35:11.229171	DEBUG	todoapp/main.go:48	Часовой пояс приложения	{"zone": "UTC"}
+2026-10-09T09:35:11.229424	DEBUG	todoapp/main.go:50	initializing postgres connection pool
+2026-10-09T09:35:11.254899	DEBUG	todoapp/main.go:60	initializing feature	{"feature": "users"}
+2026-10-09T09:35:11.254985	DEBUG	todoapp/main.go:66	initializing feature	{"feature": "tasks"}
+2026-10-09T09:35:11.255012	DEBUG	todoapp/main.go:71	initializing HTTP server
+2026-10-09T09:35:11.255180	WARN	server/server.go:59	start HTTP server	{"addr": ":5050"}
+2026-10-09T10:41:40.445106	DEBUG	middleware/common.go:58	>>> incoming HTTP request	{"request_id": "dd9a19ca-3891-46c1-8776-6ab720e2b3d8", "url": "/api/v1/tasks/11111", "http method": "PATCH", "time": "2026-10-09T10:41:40.445104"}
+2026-10-09T10:41:40.445428	WARN	response/handler.go:68	failed to decode and validate HTTP request	{"request_id": "dd9a19ca-3891-46c1-8776-6ab720e2b3d8", "url": "/api/v1/tasks/11111", "error": "decode json: EOF: invalid argument"}
+2026-10-09T10:41:40.445583	DEBUG	middleware/common.go:66	<<< обработан HTTP запрос	{"request_id": "dd9a19ca-3891-46c1-8776-6ab720e2b3d8", "url": "/api/v1/tasks/11111", "status_code": 400, "latency": "477.764µs"}
+2026-10-09T11:03:32.733851	DEBUG	middleware/common.go:58	>>> incoming HTTP request	{"request_id": "94fc2eb9-4a36-416c-aae7-f85769e17b24", "url": "/api/v1/tasks/11111", "http method": "PATCH", "time": "2026-10-09T11:03:32.733527"}
+2026-10-09T11:03:32.795795	ERROR	response/handler.go:68	ошибка при обновлении задачи	{"request_id": "94fc2eb9-4a36-416c-aae7-f85769e17b24", "url": "/api/v1/tasks/11111", "error": "get task: scan error: ERROR: relation \"todoapp.tasks\" does not exist (SQLSTATE 42P01): Неизвестная ошибка"}
+2026-10-09T11:03:32.796056	DEBUG	middleware/common.go:66	<<< обработан HTTP запрос	{"request_id": "94fc2eb9-4a36-416c-aae7-f85769e17b24", "url": "/api/v1/tasks/11111", "status_code": 500, "latency": "62.527338ms"}
+2026-10-09T11:19:45.275448	DEBUG	middleware/common.go:58	>>> incoming HTTP request	{"request_id": "febac267-5b24-4a88-8530-a4b9bf770839", "url": "/api/v1/tasks/1", "http method": "PATCH", "time": "2026-10-09T11:19:45.275254"}
+2026-10-09T11:19:45.318838	ERROR	response/handler.go:68	ошибка при обновлении задачи	{"request_id": "febac267-5b24-4a88-8530-a4b9bf770839", "url": "/api/v1/tasks/1", "error": "get task: scan error: ERROR: relation \"todoapp.tasks\" does not exist (SQLSTATE 42P01): Неизвестная ошибка"}
+2026-10-09T11:19:45.319108	DEBUG	middleware/common.go:66	<<< обработан HTTP запрос	{"request_id": "febac267-5b24-4a88-8530-a4b9bf770839", "url": "/api/v1/tasks/1", "status_code": 500, "latency": "43.852958ms"}
+2026-10-09T11:20:09.710658	DEBUG	middleware/common.go:58	>>> incoming HTTP request	{"request_id": "9436ec52-b782-47dc-8450-b637671c6205", "url": "/api/v1/tasks/1", "http method": "PATCH", "time": "2026-10-09T11:20:09.710654"}
+2026-10-09T11:20:09.752796	ERROR	response/handler.go:68	ошибка при обновлении задачи	{"request_id": "9436ec52-b782-47dc-8450-b637671c6205", "url": "/api/v1/tasks/1", "error": "get task: scan error: ERROR: relation \"todoapp.tasks\" does not exist (SQLSTATE 42P01): Неизвестная ошибка"}
+2026-10-09T11:20:09.753025	DEBUG	middleware/common.go:66	<<< обработан HTTP запрос	{"request_id": "9436ec52-b782-47dc-8450-b637671c6205", "url": "/api/v1/tasks/1", "status_code": 500, "latency": "42.36917ms"}
+2026-10-09T11:20:14.452494	DEBUG	middleware/common.go:58	>>> incoming HTTP request	{"request_id": "5c7f8e26-b376-4681-8535-0bd7545f0b9a", "url": "/api/v1/tasks/4", "http method": "PATCH", "time": "2026-10-09T11:20:14.452492"}
+2026-10-09T11:20:14.494815	ERROR	response/handler.go:68	ошибка при обновлении задачи	{"request_id": "5c7f8e26-b376-4681-8535-0bd7545f0b9a", "url": "/api/v1/tasks/4", "error": "get task: scan error: ERROR: relation \"todoapp.tasks\" does not exist (SQLSTATE 42P01): Неизвестная ошибка"}
+2026-10-09T11:20:14.495035	DEBUG	middleware/common.go:66	<<< обработан HTTP запрос	{"request_id": "5c7f8e26-b376-4681-8535-0bd7545f0b9a", "url": "/api/v1/tasks/4", "status_code": 500, "latency": "42.542618ms"}
+2026-10-09T11:20:18.893198	DEBUG	middleware/common.go:58	>>> incoming HTTP request	{"request_id": "e9d173cd-ebb1-469e-bb1a-1e47d29c361d", "url": "/api/v1/tasks/2", "http method": "PATCH", "time": "2026-10-09T11:20:18.893194"}
+2026-10-09T11:20:18.935855	ERROR	response/handler.go:68	ошибка при обновлении задачи	{"request_id": "e9d173cd-ebb1-469e-bb1a-1e47d29c361d", "url": "/api/v1/tasks/2", "error": "get task: scan error: ERROR: relation \"todoapp.tasks\" does not exist (SQLSTATE 42P01): Неизвестная ошибка"}
+2026-10-09T11:20:18.936123	DEBUG	middleware/common.go:66	<<< обработан HTTP запрос	{"request_id": "e9d173cd-ebb1-469e-bb1a-1e47d29c361d", "url": "/api/v1/tasks/2", "status_code": 500, "latency": "42.926876ms"}
+2026-10-09T11:22:09.065869	DEBUG	middleware/common.go:58	>>> incoming HTTP request	{"request_id": "3839af9a-006a-426c-82bb-c7eaab4b44ee", "url": "/api/v1/tasks/1", "http method": "PATCH", "time": "2026-10-09T11:22:09.065813"}
+2026-10-09T11:22:09.107858	ERROR	response/handler.go:68	ошибка при обновлении задачи	{"request_id": "3839af9a-006a-426c-82bb-c7eaab4b44ee", "url": "/api/v1/tasks/1", "error": "get task: scan error: ERROR: relation \"todoapp.tasks\" does not exist (SQLSTATE 42P01): Неизвестная ошибка"}
+2026-10-09T11:22:09.108104	DEBUG	middleware/common.go:66	<<< обработан HTTP запрос	{"request_id": "3839af9a-006a-426c-82bb-c7eaab4b44ee", "url": "/api/v1/tasks/1", "status_code": 500, "latency": "42.289446ms"}

@@ -1,0 +1,20 @@
+2026-10-09T12:00:41.280810	DEBUG	todoapp/main.go:48	Часовой пояс приложения	{"zone": "UTC"}
+2026-10-09T12:00:41.281041	DEBUG	todoapp/main.go:50	initializing postgres connection pool
+2026-10-09T12:00:41.298458	DEBUG	todoapp/main.go:60	initializing feature	{"feature": "users"}
+2026-10-09T12:00:41.298568	DEBUG	todoapp/main.go:66	initializing feature	{"feature": "tasks"}
+2026-10-09T12:00:41.298591	DEBUG	todoapp/main.go:71	initializing HTTP server
+2026-10-09T12:00:41.298769	WARN	server/server.go:59	start HTTP server	{"addr": ":5050"}
+2026-10-09T12:00:57.808095	DEBUG	middleware/common.go:58	>>> incoming HTTP request	{"request_id": "a4ca2022-bc6c-40da-b05d-d892a85eb30d", "url": "/api/v1/tasks/1", "http method": "PATCH", "time": "2026-10-09T12:00:57.808093"}
+2026-10-09T12:00:57.822549	DEBUG	middleware/common.go:66	<<< обработан HTTP запрос	{"request_id": "a4ca2022-bc6c-40da-b05d-d892a85eb30d", "url": "/api/v1/tasks/1", "status_code": 200, "latency": "14.452595ms"}
+2026-10-09T12:13:13.559731	DEBUG	middleware/common.go:58	>>> incoming HTTP request	{"request_id": "bb007e3d-5263-4b0a-bfa5-de231aa1b242", "url": "/api/v1/tasks", "http method": "PATCH", "time": "2026-10-09T12:13:13.559699"}
+2026-10-09T12:13:13.560138	DEBUG	middleware/common.go:66	<<< обработан HTTP запрос	{"request_id": "bb007e3d-5263-4b0a-bfa5-de231aa1b242", "url": "/api/v1/tasks", "status_code": 405, "latency": "436.537µs"}
+2026-10-09T12:13:22.187546	DEBUG	middleware/common.go:58	>>> incoming HTTP request	{"request_id": "cc8fa8ea-1ff8-4e9c-8aef-b0e506ae7f77", "url": "/api/v1/tasks", "http method": "GET", "time": "2026-10-09T12:13:22.187542"}
+2026-10-09T12:13:22.191018	DEBUG	middleware/common.go:66	<<< обработан HTTP запрос	{"request_id": "cc8fa8ea-1ff8-4e9c-8aef-b0e506ae7f77", "url": "/api/v1/tasks", "status_code": 200, "latency": "3.471654ms"}
+2026-10-09T12:20:53.984183	DEBUG	middleware/common.go:58	>>> incoming HTTP request	{"request_id": "5ccbf974-324e-4b3e-8ea3-3cd56c86fa5f", "url": "/api/v1/tasks/1", "http method": "PATCH", "time": "2026-10-09T12:20:53.984147"}
+2026-10-09T12:20:53.988572	DEBUG	middleware/common.go:66	<<< обработан HTTP запрос	{"request_id": "5ccbf974-324e-4b3e-8ea3-3cd56c86fa5f", "url": "/api/v1/tasks/1", "status_code": 200, "latency": "4.421151ms"}
+2026-10-09T12:25:40.027662	DEBUG	middleware/common.go:58	>>> incoming HTTP request	{"request_id": "3544edbd-5409-4bdb-a8e9-2c8e046eb103", "url": "/api/v1/tasks?limit=1&offset=2", "http method": "GET", "time": "2026-10-09T12:25:40.027632"}
+2026-10-09T12:25:40.029548	DEBUG	middleware/common.go:66	<<< обработан HTTP запрос	{"request_id": "3544edbd-5409-4bdb-a8e9-2c8e046eb103", "url": "/api/v1/tasks?limit=1&offset=2", "status_code": 200, "latency": "1.912318ms"}
+2026-10-09T12:25:55.440362	DEBUG	middleware/common.go:58	>>> incoming HTTP request	{"request_id": "b303b69e-c1ba-44e0-b651-a7faad51590b", "url": "/api/v1/tasks", "http method": "GET", "time": "2026-10-09T12:25:55.440359"}
+2026-10-09T12:25:55.442078	DEBUG	middleware/common.go:66	<<< обработан HTTP запрос	{"request_id": "b303b69e-c1ba-44e0-b651-a7faad51590b", "url": "/api/v1/tasks", "status_code": 200, "latency": "1.715856ms"}
+2026-10-09T12:29:37.321723	WARN	server/server.go:75	shutdown HTTP server...
+2026-10-09T12:29:37.322308	WARN	server/server.go:89	HTTP server stopped

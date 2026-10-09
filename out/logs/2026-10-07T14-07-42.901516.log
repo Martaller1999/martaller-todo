@@ -1,0 +1,8 @@
+2026-10-07T14:07:42.902409	DEBUG	todoapp/main.go:48	Часовой пояс приложения	{"zone": "UTC"}
+2026-10-07T14:07:42.902513	DEBUG	todoapp/main.go:50	initializing postgres connection pool
+2026-10-07T14:07:42.930482	DEBUG	todoapp/main.go:60	initializing feature	{"feature": "users"}
+2026-10-07T14:07:42.930615	DEBUG	todoapp/main.go:66	initializing feature	{"feature": "tasks"}
+2026-10-07T14:07:42.930627	DEBUG	todoapp/main.go:71	initializing HTTP server
+2026-10-07T14:07:42.930767	WARN	server/server.go:59	start HTTP server	{"addr": ":5050"}
+2026-10-07T14:15:44.246410	DEBUG	middleware/common.go:58	>>> incoming HTTP request	{"request_id": "66cb634d-7379-4440-8344-bf7249b21c83", "url": "/api/v1/tasks", "http method": "POST", "time": "2026-10-07T14:15:44.246408"}
+2026-10-07T14:15:44.260781	DEBUG	middleware/common.go:66	<<< обработан HTTP запрос	{"request_id": "66cb634d-7379-4440-8344-bf7249b21c83", "url": "/api/v1/tasks", "status_code": 201, "latency": "14.371297ms"}

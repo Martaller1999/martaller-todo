@@ -1,0 +1,11 @@
+2026-10-09T11:22:38.841071	DEBUG	todoapp/main.go:48	Часовой пояс приложения	{"zone": "UTC"}
+2026-10-09T11:22:38.843888	DEBUG	todoapp/main.go:50	initializing postgres connection pool
+2026-10-09T11:22:38.873131	DEBUG	todoapp/main.go:60	initializing feature	{"feature": "users"}
+2026-10-09T11:22:38.873263	DEBUG	todoapp/main.go:66	initializing feature	{"feature": "tasks"}
+2026-10-09T11:22:38.873294	DEBUG	todoapp/main.go:71	initializing HTTP server
+2026-10-09T11:22:38.874448	WARN	server/server.go:59	start HTTP server	{"addr": ":5050"}
+2026-10-09T11:37:52.624816	DEBUG	middleware/common.go:58	>>> incoming HTTP request	{"request_id": "3972acc3-1df5-4b70-ac85-bb2db58edae7", "url": "/api/v1/tasks/1", "http method": "PATCH", "time": "2026-10-09T11:37:52.624813"}
+2026-10-09T11:37:52.679241	ERROR	response/handler.go:68	ошибка при обновлении задачи	{"request_id": "3972acc3-1df5-4b70-ac85-bb2db58edae7", "url": "/api/v1/tasks/1", "error": "get task: scan error: ERROR: relation \"todoapp.tasks\" does not exist (SQLSTATE 42P01): Неизвестная ошибка"}
+2026-10-09T11:37:52.680376	DEBUG	middleware/common.go:66	<<< обработан HTTP запрос	{"request_id": "3972acc3-1df5-4b70-ac85-bb2db58edae7", "url": "/api/v1/tasks/1", "status_code": 500, "latency": "55.560343ms"}
+2026-10-09T12:00:30.009769	WARN	server/server.go:75	shutdown HTTP server...
+2026-10-09T12:00:30.010220	WARN	server/server.go:89	HTTP server stopped
