@@ -46,6 +46,25 @@ func (r *PatchTaskRequest) Validate() error {
 
 type PatchUserResponse TaskDTOResponse
 
+// PatchTask      godoc
+// @Summary       Редактирование таска
+// @Description   Редактирование информации об уже существуеющем в системе таске
+// @Description   ### Логика обновления полей (Three-state logic):
+// @Description   1. **Поле не передано**: `description` игнорируется, значение в БД не меняется
+// @Description   2. **Явно передано значение**: `"description": "Решить олимпиаду по истории за 10-11 класс"`
+// @Description   3. **Явно передан null**: `"description": null` - очищает поле в БД (set to NULL)
+// @Description   Ограничения: `title` и `completed` не могут быть выставлены как null
+// @Tags          tasks
+// @Accept        json
+// @Produce       json
+// @Param         id path int true "ID редактируемого таска"
+// @Param         request body PatchTaskRequest true "PatchTask тело запроса"
+// @Success       200 {object} PatchUserResponse "Успешно отредактированный таск"
+// @Failure       400 {object} core_http_response.ErrorResponse "Bad request"
+// @Failure       404 {object} core_http_response.ErrorResponse "Task not found"
+// @Failure       409 {object} core_http_response.ErrorResponse "Task not found"
+// @Failure       500 {object} core_http_response.ErrorResponse "Internal server error"
+// @Router        /tasks/{id} [patch]
 func (h *TasksHTTPHandler) PatchTask(rw http.ResponseWriter, r *http.Request) {
 	ctx := r.Context()
 	log := core_logger.FromContext(ctx)

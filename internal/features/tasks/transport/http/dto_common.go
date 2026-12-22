@@ -7,14 +7,14 @@ import (
 )
 
 type TaskDTOResponse struct {
-	ID           int        `json:"id"`
-	Version      int        `json:"version"`
-	Title        string     `json:"title"`
-	Description  *string    `json:"description"`
-	Completed    bool       `json:"completed"`
-	CreatedAt    time.Time  `json:"created_at"`
-	CompletedAt  *time.Time `json:"completed_at"`
-	AuthorUserID int        `json:"author_user_id"`
+	ID           int        `json:"id" example:"1488"`
+	Version      int        `json:"version" example:"67"`
+	Title        string     `json:"title" example:"Решить олимпиаду"`
+	Description  *string    `json:"description" example:"По истории 10-11 класс"`
+	Completed    bool       `json:"completed" example:"false"`
+	CreatedAt    time.Time  `json:"created_at" example:"2022-02-24T10:30:00Z"`
+	CompletedAt  *time.Time `json:"completed_at" example:"null"`
+	AuthorUserID int        `json:"author_user_id" example:"228"`
 }
 
 func taskDTOFromDomain(task domain.Task) TaskDTOResponse {

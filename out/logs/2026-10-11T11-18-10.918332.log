@@ -1,0 +1,15 @@
+2026-10-11T14:18:10.918555	DEBUG	todoapp/main.go:50	Часовой пояс приложения	{"zone": "Europe/Moscow"}
+2026-10-11T14:18:10.918791	DEBUG	todoapp/main.go:52	initializing postgres connection pool
+2026-10-11T14:18:10.931893	DEBUG	todoapp/main.go:62	initializing feature	{"feature": "users"}
+2026-10-11T14:18:10.932037	DEBUG	todoapp/main.go:67	initializing feature	{"feature": "tasks"}
+2026-10-11T14:18:10.932064	DEBUG	todoapp/main.go:72	initializing feature	{"feature": "stats"}
+2026-10-11T14:18:10.932085	DEBUG	todoapp/main.go:77	initializing HTTP server
+2026-10-11T14:18:10.932275	WARN	server/server.go:59	start HTTP server	{"addr": ":5050"}
+2026-10-11T14:18:18.900003	DEBUG	middleware/common.go:58	>>> incoming HTTP request	{"request_id": "33fd9e9a-6b2b-49fd-9420-c46c3ccbb65a", "url": "/api/v1/stats?from=2026-10-10", "http method": "GET", "time": "2026-10-11T11:18:18.899999"}
+2026-10-11T14:18:18.905647	DEBUG	middleware/common.go:66	<<< обработан HTTP запрос	{"request_id": "33fd9e9a-6b2b-49fd-9420-c46c3ccbb65a", "url": "/api/v1/stats?from=2026-10-10", "status_code": 200, "latency": "5.643701ms"}
+2026-10-11T14:18:31.651150	DEBUG	middleware/common.go:58	>>> incoming HTTP request	{"request_id": "c1b01ea2-2780-42d1-97cf-9595652ec2d9", "url": "/api/v1/stats?from=2026-01-01", "http method": "GET", "time": "2026-10-11T11:18:31.651147"}
+2026-10-11T14:18:31.653335	DEBUG	middleware/common.go:66	<<< обработан HTTP запрос	{"request_id": "c1b01ea2-2780-42d1-97cf-9595652ec2d9", "url": "/api/v1/stats?from=2026-01-01", "status_code": 200, "latency": "2.185886ms"}
+2026-10-11T14:22:33.822345	DEBUG	middleware/common.go:58	>>> incoming HTTP request	{"request_id": "1706b95f-7427-42c9-99f9-6cf100a9ddc7", "url": "/api/v1/tasks/9", "http method": "PATCH", "time": "2026-10-11T11:22:33.822302"}
+2026-10-11T14:22:33.829016	DEBUG	middleware/common.go:66	<<< обработан HTTP запрос	{"request_id": "1706b95f-7427-42c9-99f9-6cf100a9ddc7", "url": "/api/v1/tasks/9", "status_code": 200, "latency": "6.707196ms"}
+2026-10-11T14:23:01.470035	DEBUG	middleware/common.go:58	>>> incoming HTTP request	{"request_id": "7a39645f-6f1a-46d2-ac0c-5b05d3809d80", "url": "/api/v1/stats", "http method": "GET", "time": "2026-10-11T11:23:01.470031"}
+2026-10-11T14:23:01.472287	DEBUG	middleware/common.go:66	<<< обработан HTTP запрос	{"request_id": "7a39645f-6f1a-46d2-ac0c-5b05d3809d80", "url": "/api/v1/stats", "status_code": 200, "latency": "2.253043ms"}

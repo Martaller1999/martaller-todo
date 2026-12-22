@@ -1,0 +1,26 @@
+2026-10-11T10:45:16.082206	DEBUG	todoapp/main.go:50	Часовой пояс приложения	{"zone": "Europe/Moscow"}
+2026-10-11T10:45:16.082518	DEBUG	todoapp/main.go:52	initializing postgres connection pool
+2026-10-11T10:45:16.116315	DEBUG	todoapp/main.go:62	initializing feature	{"feature": "users"}
+2026-10-11T10:45:16.116453	DEBUG	todoapp/main.go:67	initializing feature	{"feature": "tasks"}
+2026-10-11T10:45:16.116482	DEBUG	todoapp/main.go:72	initializing feature	{"feature": "stats"}
+2026-10-11T10:45:16.116511	DEBUG	todoapp/main.go:77	initializing HTTP server
+2026-10-11T10:45:16.116721	WARN	server/server.go:59	start HTTP server	{"addr": ":5050"}
+2026-10-11T10:45:23.654849	DEBUG	middleware/common.go:58	>>> incoming HTTP request	{"request_id": "26d6b08c-e1cd-45a3-84b2-c870cea0c11d", "url": "/api/v1/stats", "http method": "GET", "time": "2026-10-11T07:45:23.654845"}
+2026-10-11T10:45:23.658751	DEBUG	middleware/common.go:66	<<< обработан HTTP запрос	{"request_id": "26d6b08c-e1cd-45a3-84b2-c870cea0c11d", "url": "/api/v1/stats", "status_code": 200, "latency": "3.903783ms"}
+2026-10-11T11:51:21.586296	DEBUG	middleware/common.go:58	>>> incoming HTTP request	{"request_id": "dea835cb-ff2b-4880-abdc-e6b6910a268e", "url": "/api/v1/tasks/5", "http method": "PATCH", "time": "2026-10-11T08:51:21.586261"}
+2026-10-11T11:51:21.586919	WARN	response/handler.go:68	failed to decode and validate HTTP request	{"request_id": "dea835cb-ff2b-4880-abdc-e6b6910a268e", "url": "/api/v1/tasks/5", "error": "decode json: json: cannot unmarshal string into Go value of type bool: invalid argument"}
+2026-10-11T11:51:21.587109	DEBUG	middleware/common.go:66	<<< обработан HTTP запрос	{"request_id": "dea835cb-ff2b-4880-abdc-e6b6910a268e", "url": "/api/v1/tasks/5", "status_code": 400, "latency": "846.742µs"}
+2026-10-11T11:52:47.056200	DEBUG	middleware/common.go:58	>>> incoming HTTP request	{"request_id": "eea717c7-0cdc-4c94-aca2-591c1fd10ce1", "url": "/api/v1/tasks/5", "http method": "PATCH", "time": "2026-10-11T08:52:47.056160"}
+2026-10-11T11:52:47.063265	DEBUG	middleware/common.go:66	<<< обработан HTTP запрос	{"request_id": "eea717c7-0cdc-4c94-aca2-591c1fd10ce1", "url": "/api/v1/tasks/5", "status_code": 200, "latency": "7.102071ms"}
+2026-10-11T11:57:25.455386	DEBUG	middleware/common.go:58	>>> incoming HTTP request	{"request_id": "262292e8-b33b-4850-8ccd-ddaed792f36d", "url": "/api/v1/stats", "http method": "GET", "time": "2026-10-11T08:57:25.455354"}
+2026-10-11T11:57:25.457296	DEBUG	middleware/common.go:66	<<< обработан HTTP запрос	{"request_id": "262292e8-b33b-4850-8ccd-ddaed792f36d", "url": "/api/v1/stats", "status_code": 200, "latency": "1.938722ms"}
+2026-10-11T11:58:49.572295	DEBUG	middleware/common.go:58	>>> incoming HTTP request	{"request_id": "41cc754e-e87b-491c-ae34-dbb8f228e85b", "url": "/api/v1/stats?user_id=1", "http method": "GET", "time": "2026-10-11T08:58:49.572217"}
+2026-10-11T11:58:49.575498	DEBUG	middleware/common.go:66	<<< обработан HTTP запрос	{"request_id": "41cc754e-e87b-491c-ae34-dbb8f228e85b", "url": "/api/v1/stats?user_id=1", "status_code": 200, "latency": "3.276635ms"}
+2026-10-11T12:45:56.008510	DEBUG	middleware/common.go:58	>>> incoming HTTP request	{"request_id": "2c1e4d91-5eca-4f10-9f2a-0bf7ecbda50f", "url": "/api/v1/stats?from=2026-09-11", "http method": "GET", "time": "2026-10-11T09:45:56.008484"}
+2026-10-11T12:45:56.076666	ERROR	response/handler.go:68	ошибка при получении статистики	{"request_id": "2c1e4d91-5eca-4f10-9f2a-0bf7ecbda50f", "url": "/api/v1/stats?from=2026-09-11", "error": "get tasks from repository: select tasks: ERROR: syntax error at or near \"$\" (SQLSTATE 42601)"}
+2026-10-11T12:45:56.076929	DEBUG	middleware/common.go:66	<<< обработан HTTP запрос	{"request_id": "2c1e4d91-5eca-4f10-9f2a-0bf7ecbda50f", "url": "/api/v1/stats?from=2026-09-11", "status_code": 500, "latency": "68.443384ms"}
+2026-10-11T12:46:30.356537	DEBUG	middleware/common.go:58	>>> incoming HTTP request	{"request_id": "21af3c09-f250-47e6-8ed3-07fe05aff5e5", "url": "/api/v1/stats", "http method": "GET", "time": "2026-10-11T09:46:30.356534"}
+2026-10-11T12:46:30.361185	DEBUG	middleware/common.go:66	<<< обработан HTTP запрос	{"request_id": "21af3c09-f250-47e6-8ed3-07fe05aff5e5", "url": "/api/v1/stats", "status_code": 200, "latency": "4.648961ms"}
+2026-10-11T12:46:48.548224	DEBUG	middleware/common.go:58	>>> incoming HTTP request	{"request_id": "c0a8d07b-a9f8-46c6-963a-20ecefa571f7", "url": "/api/v1/stats?from=2026-01-01", "http method": "GET", "time": "2026-10-11T09:46:48.548221"}
+2026-10-11T12:46:48.591263	ERROR	response/handler.go:68	ошибка при получении статистики	{"request_id": "c0a8d07b-a9f8-46c6-963a-20ecefa571f7", "url": "/api/v1/stats?from=2026-01-01", "error": "get tasks from repository: select tasks: ERROR: syntax error at or near \"$\" (SQLSTATE 42601)"}
+2026-10-11T12:46:48.591475	DEBUG	middleware/common.go:66	<<< обработан HTTP запрос	{"request_id": "c0a8d07b-a9f8-46c6-963a-20ecefa571f7", "url": "/api/v1/stats?from=2026-01-01", "status_code": 500, "latency": "43.252223ms"}

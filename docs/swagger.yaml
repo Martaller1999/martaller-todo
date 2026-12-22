@@ -1,0 +1,627 @@
+basePath: /api/v1
+definitions:
+  github_com_Martaller1999_martaller-todo_internal_core_transport_http_response.ErrorResponse:
+    properties:
+      error:
+        example: full error text
+        type: string
+      message:
+        example: Кчау
+        type: string
+    type: object
+  github_com_Martaller1999_martaller-todo_internal_core_transport_http_types.Nullable-bool:
+    properties:
+      set:
+        type: boolean
+      value:
+        type: boolean
+    type: object
+  github_com_Martaller1999_martaller-todo_internal_core_transport_http_types.Nullable-string:
+    properties:
+      set:
+        type: boolean
+      value:
+        type: string
+    type: object
+  internal_features_stats_transport_http.GetStatsResponse:
+    properties:
+      tasks_average_accomplishment_time:
+        example: 2m28s
+        type: string
+      tasks_completed:
+        example: 67
+        type: integer
+      tasks_completed_rate:
+        example: 20
+        type: number
+      tasks_created:
+        example: 666
+        type: integer
+    type: object
+  internal_features_tasks_transport_http.CreateTaskRequest:
+    properties:
+      author_user_id:
+        example: 1488
+        type: integer
+      description:
+        example: По истории за 10-11 класс
+        maxLength: 1000
+        minLength: 1
+        type: string
+      title:
+        example: Решить олимпиаду
+        maxLength: 100
+        minLength: 1
+        type: string
+    required:
+    - author_user_id
+    - title
+    type: object
+  internal_features_tasks_transport_http.CreateTaskResponse:
+    properties:
+      author_user_id:
+        example: 228
+        type: integer
+      completed:
+        example: false
+        type: boolean
+      completed_at:
+        example: "null"
+        type: string
+      created_at:
+        example: "2022-02-24T10:30:00Z"
+        type: string
+      description:
+        example: По истории 10-11 класс
+        type: string
+      id:
+        example: 1488
+        type: integer
+      title:
+        example: Решить олимпиаду
+        type: string
+      version:
+        example: 67
+        type: integer
+    type: object
+  internal_features_tasks_transport_http.GetTaskResponse:
+    properties:
+      author_user_id:
+        example: 228
+        type: integer
+      completed:
+        example: false
+        type: boolean
+      completed_at:
+        example: "null"
+        type: string
+      created_at:
+        example: "2022-02-24T10:30:00Z"
+        type: string
+      description:
+        example: По истории 10-11 класс
+        type: string
+      id:
+        example: 1488
+        type: integer
+      title:
+        example: Решить олимпиаду
+        type: string
+      version:
+        example: 67
+        type: integer
+    type: object
+  internal_features_tasks_transport_http.PatchTaskRequest:
+    properties:
+      completed:
+        $ref: '#/definitions/github_com_Martaller1999_martaller-todo_internal_core_transport_http_types.Nullable-bool'
+      description:
+        $ref: '#/definitions/github_com_Martaller1999_martaller-todo_internal_core_transport_http_types.Nullable-string'
+      title:
+        $ref: '#/definitions/github_com_Martaller1999_martaller-todo_internal_core_transport_http_types.Nullable-string'
+    type: object
+  internal_features_tasks_transport_http.PatchUserResponse:
+    properties:
+      author_user_id:
+        example: 228
+        type: integer
+      completed:
+        example: false
+        type: boolean
+      completed_at:
+        example: "null"
+        type: string
+      created_at:
+        example: "2022-02-24T10:30:00Z"
+        type: string
+      description:
+        example: По истории 10-11 класс
+        type: string
+      id:
+        example: 1488
+        type: integer
+      title:
+        example: Решить олимпиаду
+        type: string
+      version:
+        example: 67
+        type: integer
+    type: object
+  internal_features_tasks_transport_http.TaskDTOResponse:
+    properties:
+      author_user_id:
+        example: 228
+        type: integer
+      completed:
+        example: false
+        type: boolean
+      completed_at:
+        example: "null"
+        type: string
+      created_at:
+        example: "2022-02-24T10:30:00Z"
+        type: string
+      description:
+        example: По истории 10-11 класс
+        type: string
+      id:
+        example: 1488
+        type: integer
+      title:
+        example: Решить олимпиаду
+        type: string
+      version:
+        example: 67
+        type: integer
+    type: object
+  internal_features_users_transport_http.CreateUserRequest:
+    properties:
+      full_name:
+        example: Вадим Марталлер
+        maxLength: 100
+        minLength: 3
+        type: string
+      phone_number:
+        example: "+78005553535"
+        maxLength: 15
+        minLength: 10
+        type: string
+    required:
+    - full_name
+    type: object
+  internal_features_users_transport_http.CreateUserResponse:
+    properties:
+      full_name:
+        example: Вадим Марталлер
+        type: string
+      id:
+        example: 1488
+        type: integer
+      phone_number:
+        example: "+78005553535"
+        type: string
+      version:
+        example: 67
+        type: integer
+    type: object
+  internal_features_users_transport_http.GetUserResponse:
+    properties:
+      full_name:
+        example: Вадим Марталлер
+        type: string
+      id:
+        example: 1488
+        type: integer
+      phone_number:
+        example: "+78005553535"
+        type: string
+      version:
+        example: 67
+        type: integer
+    type: object
+  internal_features_users_transport_http.PatchUserRequest:
+    properties:
+      full_name:
+        example: Вадим Марталлер
+        type: string
+      phone_number:
+        example: "+78005553535"
+        type: string
+    type: object
+  internal_features_users_transport_http.UserDTOResponse:
+    properties:
+      full_name:
+        example: Вадим Марталлер
+        type: string
+      id:
+        example: 1488
+        type: integer
+      phone_number:
+        example: "+78005553535"
+        type: string
+      version:
+        example: 67
+        type: integer
+    type: object
+host: 127.0.0.1:5050
+info:
+  contact: {}
+  description: Martallertodo REST-API scheme
+  title: Martaller Todo API
+  version: "1.0"
+paths:
+  /stats:
+    get:
+      description: Получение статистики по задачам с опц-ой фильтрацией по user_id
+        и/или дате
+      parameters:
+      - description: Фильтрация статистики по определённому юзеру
+        in: query
+        name: user_id
+        type: integer
+      - description: 'Первый день фильтра даты (включительно), формат: YYYY-MM-DD'
+        in: query
+        name: from
+        type: string
+      - description: 'Последний день фильтра даты (не включительно), формат: YYYY-MM-DD'
+        in: query
+        name: to
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: Успешное получение статистики
+          schema:
+            $ref: '#/definitions/internal_features_stats_transport_http.GetStatsResponse'
+        "400":
+          description: Bad request
+          schema:
+            $ref: '#/definitions/github_com_Martaller1999_martaller-todo_internal_core_transport_http_response.ErrorResponse'
+        "500":
+          description: Internal server error
+          schema:
+            $ref: '#/definitions/github_com_Martaller1999_martaller-todo_internal_core_transport_http_response.ErrorResponse'
+      summary: Получение статистики
+      tags:
+      - stats
+  /tasks:
+    get:
+      description: Получение списка тасков с опц-ой пагинацией и филтрацией по ID
+        автора таска
+      parameters:
+      - description: Фильтрация тасков по ID создателя
+        in: query
+        name: user_id
+        type: integer
+      - description: Размер страницы с тасками
+        in: query
+        name: limit
+        type: integer
+      - description: Смещение страницы с тасками
+        in: query
+        name: offset
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: Список тасков
+          schema:
+            items:
+              $ref: '#/definitions/internal_features_tasks_transport_http.TaskDTOResponse'
+            type: array
+        "400":
+          description: Bad request
+          schema:
+            $ref: '#/definitions/github_com_Martaller1999_martaller-todo_internal_core_transport_http_response.ErrorResponse'
+        "500":
+          description: Internal server error
+          schema:
+            $ref: '#/definitions/github_com_Martaller1999_martaller-todo_internal_core_transport_http_response.ErrorResponse'
+      summary: Все таски
+      tags:
+      - tasks
+    post:
+      consumes:
+      - application/json
+      description: Создание нового таска в системе задач
+      parameters:
+      - description: CreateTask тело запроса
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/internal_features_tasks_transport_http.CreateTaskRequest'
+      produces:
+      - application/json
+      responses:
+        "201":
+          description: Успешно созданный таск
+          schema:
+            $ref: '#/definitions/internal_features_tasks_transport_http.CreateTaskResponse'
+        "400":
+          description: Bad request
+          schema:
+            $ref: '#/definitions/github_com_Martaller1999_martaller-todo_internal_core_transport_http_response.ErrorResponse'
+        "404":
+          description: Author not found
+          schema:
+            $ref: '#/definitions/github_com_Martaller1999_martaller-todo_internal_core_transport_http_response.ErrorResponse'
+        "500":
+          description: Internal server error
+          schema:
+            $ref: '#/definitions/github_com_Martaller1999_martaller-todo_internal_core_transport_http_response.ErrorResponse'
+      summary: Создание таска
+      tags:
+      - tasks
+  /tasks/{id}:
+    delete:
+      description: Удаление таска в системе задач по ID
+      parameters:
+      - description: ID удаляемого таска
+        in: path
+        name: id
+        required: true
+        type: integer
+      responses:
+        "204":
+          description: Успешное удаление таска
+        "400":
+          description: Bad request
+          schema:
+            $ref: '#/definitions/github_com_Martaller1999_martaller-todo_internal_core_transport_http_response.ErrorResponse'
+        "404":
+          description: Task not found
+          schema:
+            $ref: '#/definitions/github_com_Martaller1999_martaller-todo_internal_core_transport_http_response.ErrorResponse'
+        "500":
+          description: Internal server error
+          schema:
+            $ref: '#/definitions/github_com_Martaller1999_martaller-todo_internal_core_transport_http_response.ErrorResponse'
+      summary: Удаление таска
+      tags:
+      - tasks
+    get:
+      description: Получение таска в системе задач по ID
+      parameters:
+      - description: ID получаемого таска
+        in: path
+        name: id
+        required: true
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: Таск найден
+          schema:
+            $ref: '#/definitions/internal_features_tasks_transport_http.GetTaskResponse'
+        "400":
+          description: Bad request
+          schema:
+            $ref: '#/definitions/github_com_Martaller1999_martaller-todo_internal_core_transport_http_response.ErrorResponse'
+        "404":
+          description: Task not found
+          schema:
+            $ref: '#/definitions/github_com_Martaller1999_martaller-todo_internal_core_transport_http_response.ErrorResponse'
+        "500":
+          description: Internal server error
+          schema:
+            $ref: '#/definitions/github_com_Martaller1999_martaller-todo_internal_core_transport_http_response.ErrorResponse'
+      summary: Получение таска
+      tags:
+      - tasks
+    patch:
+      consumes:
+      - application/json
+      description: |-
+        Редактирование информации об уже существуеющем в системе таске
+        ### Логика обновления полей (Three-state logic):
+        1. **Поле не передано**: `description` игнорируется, значение в БД не меняется
+        2. **Явно передано значение**: `"description": "Решить олимпиаду по истории за 10-11 класс"`
+        3. **Явно передан null**: `"description": null` - очищает поле в БД (set to NULL)
+        Ограничения: `title` и `completed` не могут быть выставлены как null
+      parameters:
+      - description: ID редактируемого таска
+        in: path
+        name: id
+        required: true
+        type: integer
+      - description: PatchTask тело запроса
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/internal_features_tasks_transport_http.PatchTaskRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: Успешно отредактированный таск
+          schema:
+            $ref: '#/definitions/internal_features_tasks_transport_http.PatchUserResponse'
+        "400":
+          description: Bad request
+          schema:
+            $ref: '#/definitions/github_com_Martaller1999_martaller-todo_internal_core_transport_http_response.ErrorResponse'
+        "404":
+          description: Task not found
+          schema:
+            $ref: '#/definitions/github_com_Martaller1999_martaller-todo_internal_core_transport_http_response.ErrorResponse'
+        "409":
+          description: Task not found
+          schema:
+            $ref: '#/definitions/github_com_Martaller1999_martaller-todo_internal_core_transport_http_response.ErrorResponse'
+        "500":
+          description: Internal server error
+          schema:
+            $ref: '#/definitions/github_com_Martaller1999_martaller-todo_internal_core_transport_http_response.ErrorResponse'
+      summary: Редактирование таска
+      tags:
+      - tasks
+  /users:
+    get:
+      description: Просмотр списка юзеров с опциональной пагинацией
+      parameters:
+      - description: Размер страницы
+        in: query
+        name: limit
+        type: integer
+      - description: Смещение страницы
+        in: query
+        name: offset
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: Успешное получение списка юзеров
+          schema:
+            items:
+              $ref: '#/definitions/internal_features_users_transport_http.UserDTOResponse'
+            type: array
+        "400":
+          description: Bad request
+          schema:
+            $ref: '#/definitions/github_com_Martaller1999_martaller-todo_internal_core_transport_http_response.ErrorResponse'
+        "500":
+          description: Internal server error
+          schema:
+            $ref: '#/definitions/github_com_Martaller1999_martaller-todo_internal_core_transport_http_response.ErrorResponse'
+      summary: Список юзеров
+      tags:
+      - users
+    post:
+      consumes:
+      - application/json
+      description: Создание нового юзера в системе задач
+      parameters:
+      - description: CreateUser тело запроса
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/internal_features_users_transport_http.CreateUserRequest'
+      produces:
+      - application/json
+      responses:
+        "201":
+          description: Успешно созданный пользователь
+          schema:
+            $ref: '#/definitions/internal_features_users_transport_http.CreateUserResponse'
+        "400":
+          description: Bad request
+          schema:
+            $ref: '#/definitions/github_com_Martaller1999_martaller-todo_internal_core_transport_http_response.ErrorResponse'
+        "500":
+          description: Internal server error
+          schema:
+            $ref: '#/definitions/github_com_Martaller1999_martaller-todo_internal_core_transport_http_response.ErrorResponse'
+      summary: Создание юзера
+      tags:
+      - users
+  /users/{id}:
+    delete:
+      description: существующего в системе задача юзера по id
+      parameters:
+      - description: ID удаляемого пользователя
+        in: path
+        name: id
+        required: true
+        type: integer
+      responses:
+        "400":
+          description: Bad request
+          schema:
+            $ref: '#/definitions/github_com_Martaller1999_martaller-todo_internal_core_transport_http_response.ErrorResponse'
+        "404":
+          description: User not found
+          schema:
+            $ref: '#/definitions/github_com_Martaller1999_martaller-todo_internal_core_transport_http_response.ErrorResponse'
+        "500":
+          description: Internal server error
+          schema:
+            $ref: '#/definitions/github_com_Martaller1999_martaller-todo_internal_core_transport_http_response.ErrorResponse'
+      summary: Удаление юзера
+      tags:
+      - users
+    get:
+      description: Получение даного юзера по ID
+      parameters:
+      - description: ID получаемого юзера
+        in: path
+        name: id
+        required: true
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: Юзер успешно найден
+          schema:
+            $ref: '#/definitions/internal_features_users_transport_http.GetUserResponse'
+        "400":
+          description: Bad request
+          schema:
+            $ref: '#/definitions/github_com_Martaller1999_martaller-todo_internal_core_transport_http_response.ErrorResponse'
+        "404":
+          description: User not found
+          schema:
+            $ref: '#/definitions/github_com_Martaller1999_martaller-todo_internal_core_transport_http_response.ErrorResponse'
+        "500":
+          description: Internal server error
+          schema:
+            $ref: '#/definitions/github_com_Martaller1999_martaller-todo_internal_core_transport_http_response.ErrorResponse'
+      summary: Получение юзера
+      tags:
+      - users
+    patch:
+      consumes:
+      - application/json
+      description: |-
+        Редактирование уже существующего юзера
+        ### Логика обновления полей (Three-state logic):
+        1) **Поле не передано:** `phone_number` игнорируется, данные в БД не меняются
+        2) **Явно передано значение**: `"phone_number": "+78005553535"` - устанавливает новый номер в БД
+        3) **Передан null**: `phone_number": null` - очищает значение в БД (set to NULL)
+        Ограничения: `full_name` не может быть выставлен как null
+      parameters:
+      - description: ID редактируемого юзера
+        in: path
+        name: id
+        required: true
+        type: integer
+      - description: Patch user тело запроса
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/internal_features_users_transport_http.PatchUserRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: Успешно отредактированный юзер
+          schema:
+            $ref: '#/definitions/internal_features_users_transport_http.PatchUserRequest'
+        "400":
+          description: Bad request
+          schema:
+            $ref: '#/definitions/github_com_Martaller1999_martaller-todo_internal_core_transport_http_response.ErrorResponse'
+        "404":
+          description: User not found
+          schema:
+            $ref: '#/definitions/github_com_Martaller1999_martaller-todo_internal_core_transport_http_response.ErrorResponse'
+        "409":
+          description: Conflict
+          schema:
+            $ref: '#/definitions/github_com_Martaller1999_martaller-todo_internal_core_transport_http_response.ErrorResponse'
+        "500":
+          description: Internal server error
+          schema:
+            $ref: '#/definitions/github_com_Martaller1999_martaller-todo_internal_core_transport_http_response.ErrorResponse'
+      summary: Редактирование юзера
+      tags:
+      - users
+swagger: "2.0"

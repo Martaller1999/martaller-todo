@@ -1,0 +1,13 @@
+2026-10-13T22:39:19.945951	DEBUG	martallertodo/main.go:52	Часовой пояс приложения	{"zone": "Europe/Moscow"}
+2026-10-13T22:39:19.946276	DEBUG	martallertodo/main.go:54	initializing postgres connection pool
+2026-10-13T22:39:19.959629	DEBUG	martallertodo/main.go:64	initializing feature	{"feature": "users"}
+2026-10-13T22:39:19.959752	DEBUG	martallertodo/main.go:69	initializing feature	{"feature": "tasks"}
+2026-10-13T22:39:19.959785	DEBUG	martallertodo/main.go:74	initializing feature	{"feature": "stats"}
+2026-10-13T22:39:19.959814	DEBUG	martallertodo/main.go:79	initializing HTTP server
+2026-10-13T22:39:19.960049	WARN	server/server.go:79	start HTTP server	{"addr": ":5050"}
+2026-10-13T22:39:41.647762	DEBUG	middleware/common.go:58	>>> incoming HTTP request	{"request_id": "1eeea476-2258-43be-a482-3d2628838c44", "url": "/swagger", "http method": "GET", "time": "2026-10-13T19:39:41.647759"}
+2026-10-13T22:39:41.647929	DEBUG	middleware/common.go:66	<<< обработан HTTP запрос	{"request_id": "1eeea476-2258-43be-a482-3d2628838c44", "url": "/swagger", "status_code": 404, "latency": "168.959µs"}
+2026-10-13T22:39:41.760762	DEBUG	middleware/common.go:58	>>> incoming HTTP request	{"request_id": "0bee811e-3a15-482b-9de7-8a523f679f8b", "url": "/favicon.ico", "http method": "GET", "time": "2026-10-13T19:39:41.760759"}
+2026-10-13T22:39:41.760919	DEBUG	middleware/common.go:66	<<< обработан HTTP запрос	{"request_id": "0bee811e-3a15-482b-9de7-8a523f679f8b", "url": "/favicon.ico", "status_code": 404, "latency": "159.872µs"}
+2026-10-13T22:40:20.756957	DEBUG	middleware/common.go:58	>>> incoming HTTP request	{"request_id": "b742a685-f17f-4fe6-843c-0ee89e1961ef", "url": "/swagger", "http method": "GET", "time": "2026-10-13T19:40:20.756953"}
+2026-10-13T22:40:20.757180	DEBUG	middleware/common.go:66	<<< обработан HTTP запрос	{"request_id": "b742a685-f17f-4fe6-843c-0ee89e1961ef", "url": "/swagger", "status_code": 404, "latency": "226.368µs"}

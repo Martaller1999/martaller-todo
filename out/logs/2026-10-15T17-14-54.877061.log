@@ -1,0 +1,8 @@
+2026-10-15T20:14:54.877870	DEBUG	martallertodo/main.go:56	Часовой пояс приложения	{"zone": "Europe/Moscow"}
+2026-10-15T20:14:54.878039	DEBUG	martallertodo/main.go:58	initializing postgres connection pool
+2026-10-15T20:14:54.891602	DEBUG	martallertodo/main.go:68	initializing feature	{"feature": "users"}
+2026-10-15T20:14:54.891742	DEBUG	martallertodo/main.go:73	initializing feature	{"feature": "tasks"}
+2026-10-15T20:14:54.891770	DEBUG	martallertodo/main.go:78	initializing feature	{"feature": "stats"}
+2026-10-15T20:14:54.891794	DEBUG	martallertodo/main.go:83	initializing HTTP server
+2026-10-15T20:14:54.892222	WARN	server/server.go:79	start HTTP server	{"addr": ":5050"}
+2026-10-15T20:14:54.892800	ERROR	martallertodo/main.go:111	HTTP server run error	{"error": "listen and server HTTP: listen tcp :5050: bind: address already in use"}

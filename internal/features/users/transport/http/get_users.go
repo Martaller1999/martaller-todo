@@ -11,6 +11,17 @@ import (
 
 type GetUsersResponse []UserDTOResponse
 
+// GetUsers     godoc
+// @Summary     Список юзеров
+// @Description Просмотр списка юзеров с опциональной пагинацией
+// @Tags        users
+// @Produce     json
+// @Param       limit query int false "Размер страницы"
+// @Param       offset query int false "Смещение страницы"
+// @Success     200 {object} GetUsersResponse "Успешное получение списка юзеров"
+// @Failure     400 {object} core_http_response.ErrorResponse "Bad request"
+// @Failure     500 {object} core_http_response.ErrorResponse "Internal server error"
+// @Router      /users [get]
 func (h *UsersHTTPHandler) GetUsers(rw http.ResponseWriter, r *http.Request) {
 	ctx := r.Context()
 	log := core_logger.FromContext(ctx)

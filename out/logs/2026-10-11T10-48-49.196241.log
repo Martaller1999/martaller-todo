@@ -1,0 +1,13 @@
+2026-10-11T13:48:49.196465	DEBUG	todoapp/main.go:50	Часовой пояс приложения	{"zone": "Europe/Moscow"}
+2026-10-11T13:48:49.197412	DEBUG	todoapp/main.go:52	initializing postgres connection pool
+2026-10-11T13:48:49.220086	DEBUG	todoapp/main.go:62	initializing feature	{"feature": "users"}
+2026-10-11T13:48:49.220342	DEBUG	todoapp/main.go:67	initializing feature	{"feature": "tasks"}
+2026-10-11T13:48:49.220382	DEBUG	todoapp/main.go:72	initializing feature	{"feature": "stats"}
+2026-10-11T13:48:49.220421	DEBUG	todoapp/main.go:77	initializing HTTP server
+2026-10-11T13:48:49.221684	WARN	server/server.go:59	start HTTP server	{"addr": ":5050"}
+2026-10-11T13:48:54.646366	DEBUG	middleware/common.go:58	>>> incoming HTTP request	{"request_id": "43633ff5-e36c-4408-9c2b-0c4c78f83313", "url": "/api/v1/stats?from=2026-01-01", "http method": "GET", "time": "2026-10-11T10:48:54.646364"}
+2026-10-11T13:48:54.649988	ERROR	response/handler.go:68	ошибка при получении статистики	{"request_id": "43633ff5-e36c-4408-9c2b-0c4c78f83313", "url": "/api/v1/stats?from=2026-01-01", "error": "get tasks from repository: select tasks: ERROR: syntax error at or near \"$\" (SQLSTATE 42601)"}
+2026-10-11T13:48:54.651084	DEBUG	middleware/common.go:66	<<< обработан HTTP запрос	{"request_id": "43633ff5-e36c-4408-9c2b-0c4c78f83313", "url": "/api/v1/stats?from=2026-01-01", "status_code": 500, "latency": "4.715764ms"}
+2026-10-11T13:49:08.529520	DEBUG	middleware/common.go:58	>>> incoming HTTP request	{"request_id": "59ca02c5-bcee-4f9c-bbe9-7699adcfa5d8", "url": "/api/v1/stats?from=2026-10-10", "http method": "GET", "time": "2026-10-11T10:49:08.529517"}
+2026-10-11T13:49:08.571970	ERROR	response/handler.go:68	ошибка при получении статистики	{"request_id": "59ca02c5-bcee-4f9c-bbe9-7699adcfa5d8", "url": "/api/v1/stats?from=2026-10-10", "error": "get tasks from repository: select tasks: ERROR: syntax error at or near \"$\" (SQLSTATE 42601)"}
+2026-10-11T13:49:08.572161	DEBUG	middleware/common.go:66	<<< обработан HTTP запрос	{"request_id": "59ca02c5-bcee-4f9c-bbe9-7699adcfa5d8", "url": "/api/v1/stats?from=2026-10-10", "status_code": 500, "latency": "42.642792ms"}

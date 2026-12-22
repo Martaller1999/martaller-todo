@@ -1,6 +1,0 @@
-2026-10-07T18:29:36.437620	DEBUG	todoapp/main.go:48	Часовой пояс приложения	{"zone": "UTC"}
-2026-10-07T18:29:36.437785	DEBUG	todoapp/main.go:50	initializing postgres connection pool
-2026-10-07T18:29:36.479881	DEBUG	todoapp/main.go:60	initializing feature	{"feature": "users"}
-2026-10-07T18:29:36.479938	DEBUG	todoapp/main.go:66	initializing feature	{"feature": "tasks"}
-2026-10-07T18:29:36.479951	DEBUG	todoapp/main.go:71	initializing HTTP server
-2026-10-07T18:29:36.480042	WARN	server/server.go:59	start HTTP server	{"addr": ":5050"}

@@ -13,10 +13,29 @@ import (
 )
 
 type PatchUserRequest struct {
-	FullName    core_http_types.Nullable[string] `json:"full_name"`
-	PhoneNumber core_http_types.Nullable[string] `json:"phone_number"`
+	FullName    core_http_types.Nullable[string] `json:"full_name" swaggertype:"string" example:"Вадим Марталлер"`
+	PhoneNumber core_http_types.Nullable[string] `json:"phone_number" swaggertype:"string" example:"+78005553535"`
 }
 
+// PatchUser     godoc
+// @Summary      Редактирование юзера
+// @Description  Редактирование уже существующего юзера
+// @Description  ### Логика обновления полей (Three-state logic):
+// @Description  1) **Поле не передано:** `phone_number` игнорируется, данные в БД не меняются
+// @Description  2) **Явно передано значение**: `"phone_number": "+78005553535"` - устанавливает новый номер в БД
+// @Description  3) **Передан null**: `phone_number": null` - очищает значение в БД (set to NULL)
+// @Description  Ограничения: `full_name` не может быть выставлен как null
+// @Tags         users
+// @Accept       json
+// @Produce      json
+// @Param        id path int true "ID редактируемого юзера"
+// @Param        request body PatchUserRequest true "Patch user тело запроса"
+// @Success      200 {object} PatchUserRequest "Успешно отредактированный юзер"
+// @Failure      400 {object} core_http_response.ErrorResponse "Bad request"
+// @Failure      404 {object} core_http_response.ErrorResponse "User not found"
+// @Failure      409 {object} core_http_response.ErrorResponse "Conflict"
+// @Failure      500 {object} core_http_response.ErrorResponse "Internal server error"
+// @Router       /users/{id} [patch]
 func (r *PatchUserRequest) Validate() error {
 	if r.FullName.Set {
 		if r.FullName.Value == nil {

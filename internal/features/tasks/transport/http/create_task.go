@@ -10,13 +10,25 @@ import (
 )
 
 type CreateTaskRequest struct {
-	Title        string  `json:"title" validate:"required,min=1,max=100"`
-	Description  *string `json:"description" validate:"omitempty,min=1,max=1000"`
-	AuthorUserID int     `json:"author_user_id" validate:"required"`
+	Title        string  `json:"title" validate:"required,min=1,max=100" example:"Решить олимпиаду"`
+	Description  *string `json:"description" validate:"omitempty,min=1,max=1000" example:"По истории за 10-11 класс"`
+	AuthorUserID int     `json:"author_user_id" validate:"required" example:"1488"`
 }
 
 type CreateTaskResponse TaskDTOResponse
 
+// CreateTask     godoc
+// @Summary       Создание таска
+// @Description   Создание нового таска в системе задач
+// @Tags          tasks
+// @Accept        json
+// @Produce       json
+// @Param         request body CreateTaskRequest true "CreateTask тело запроса"
+// @Success       201 {object} CreateTaskResponse "Успешно созданный таск"
+// @Failure       400 {object} core_http_response.ErrorResponse "Bad request"
+// @Failure       404 {object} core_http_response.ErrorResponse "Author not found"
+// @Failure       500 {object} core_http_response.ErrorResponse "Internal server error"
+// @Router        /tasks [post]
 func (h *TasksHTTPHandler) CreateTask(rw http.ResponseWriter, r *http.Request) {
 	ctx := r.Context()
 	log := core_logger.FromContext(ctx)

@@ -1,0 +1,10 @@
+2026-10-11T13:51:56.718885	DEBUG	todoapp/main.go:50	Часовой пояс приложения	{"zone": "Europe/Moscow"}
+2026-10-11T13:51:56.719165	DEBUG	todoapp/main.go:52	initializing postgres connection pool
+2026-10-11T13:51:56.733658	DEBUG	todoapp/main.go:62	initializing feature	{"feature": "users"}
+2026-10-11T13:51:56.734018	DEBUG	todoapp/main.go:67	initializing feature	{"feature": "tasks"}
+2026-10-11T13:51:56.734073	DEBUG	todoapp/main.go:72	initializing feature	{"feature": "stats"}
+2026-10-11T13:51:56.734110	DEBUG	todoapp/main.go:77	initializing HTTP server
+2026-10-11T13:51:56.734504	WARN	server/server.go:59	start HTTP server	{"addr": ":5050"}
+2026-10-11T13:52:04.252478	DEBUG	middleware/common.go:58	>>> incoming HTTP request	{"request_id": "66947f54-1fc2-47e4-866e-70d8a66fdc8e", "url": "/api/v1/stats?from=2026-10-10", "http method": "GET", "time": "2026-10-11T10:52:04.252474"}
+2026-10-11T13:52:04.294908	ERROR	response/handler.go:68	ошибка при получении статистики	{"request_id": "66947f54-1fc2-47e4-866e-70d8a66fdc8e", "url": "/api/v1/stats?from=2026-10-10", "error": "get tasks from repository: select tasks: ERROR: syntax error at or near \"$\" (SQLSTATE 42601)"}
+2026-10-11T13:52:04.295146	DEBUG	middleware/common.go:66	<<< обработан HTTP запрос	{"request_id": "66947f54-1fc2-47e4-866e-70d8a66fdc8e", "url": "/api/v1/stats?from=2026-10-10", "status_code": 500, "latency": "42.670655ms"}

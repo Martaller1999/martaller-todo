@@ -1,0 +1,11 @@
+2026-10-17T18:36:07.840798	DEBUG	martallertodo/main.go:56	Часовой пояс приложения	{"zone": "Europe/Moscow"}
+2026-10-17T18:36:07.841081	DEBUG	martallertodo/main.go:58	initializing postgres connection pool
+2026-10-17T18:36:07.854846	DEBUG	martallertodo/main.go:68	initializing feature	{"feature": "users"}
+2026-10-17T18:36:07.854971	DEBUG	martallertodo/main.go:73	initializing feature	{"feature": "tasks"}
+2026-10-17T18:36:07.855003	DEBUG	martallertodo/main.go:78	initializing feature	{"feature": "stats"}
+2026-10-17T18:36:07.855027	DEBUG	martallertodo/main.go:83	initializing HTTP server
+2026-10-17T18:36:07.855513	WARN	server/server.go:80	start HTTP server	{"addr": ":5050"}
+2026-10-17T18:36:21.129397	DEBUG	middleware/common.go:81	>>> incoming HTTP request	{"request_id": "7c4f0cf8-c7e6-40ab-938d-c62cf4bc066b", "url": "/api/v1/users", "http method": "GET", "time": "2026-10-17T15:36:21.129394"}
+2026-10-17T18:36:21.160216	DEBUG	middleware/common.go:89	<<< обработан HTTP запрос	{"request_id": "7c4f0cf8-c7e6-40ab-938d-c62cf4bc066b", "url": "/api/v1/users", "status_code": 200, "latency": "30.818284ms"}
+2026-10-17T18:52:14.162864	DEBUG	middleware/common.go:81	>>> incoming HTTP request	{"request_id": "413c5fac-8f9a-4371-84e2-33899d212e07", "url": "/api/v1/users", "http method": "GET", "time": "2026-10-17T15:52:14.162839"}
+2026-10-17T18:52:14.164273	DEBUG	middleware/common.go:89	<<< обработан HTTP запрос	{"request_id": "413c5fac-8f9a-4371-84e2-33899d212e07", "url": "/api/v1/users", "status_code": 200, "latency": "1.430499ms"}
