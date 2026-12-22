@@ -1,0 +1,3 @@
+2026-12-12T08:31:22.439978	DEBUG	martallertodo/main.go:59	Часовой пояс приложения	{"zone": "UTC"}
+2026-12-12T08:31:22.444702	DEBUG	martallertodo/main.go:61	initializing postgres connection pool
+2026-12-12T08:31:22.469116	FATAL	martallertodo/main.go:67	failed to init postgres connection pool	{"error": "pgxpool ping: failed to connect to `user=test-user-123 database=test-db`: 172.19.0.2:5432 (martallertodo-postgres): dial error: dial tcp 172.19.0.2:5432: connect: connection refused"}

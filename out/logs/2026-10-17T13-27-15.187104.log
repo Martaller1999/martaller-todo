@@ -1,0 +1,17 @@
+2026-10-17T16:27:15.187332	DEBUG	martallertodo/main.go:56	Часовой пояс приложения	{"zone": "Europe/Moscow"}
+2026-10-17T16:27:15.187567	DEBUG	martallertodo/main.go:58	initializing postgres connection pool
+2026-10-17T16:27:15.201501	DEBUG	martallertodo/main.go:68	initializing feature	{"feature": "users"}
+2026-10-17T16:27:15.201687	DEBUG	martallertodo/main.go:73	initializing feature	{"feature": "tasks"}
+2026-10-17T16:27:15.201715	DEBUG	martallertodo/main.go:78	initializing feature	{"feature": "stats"}
+2026-10-17T16:27:15.201757	DEBUG	martallertodo/main.go:83	initializing HTTP server
+2026-10-17T16:27:15.202224	WARN	server/server.go:80	start HTTP server	{"addr": ":5050"}
+2026-10-17T16:27:20.702328	DEBUG	middleware/common.go:80	>>> incoming HTTP request	{"request_id": "1479f158-e08f-457b-9625-d4857fb13117", "url": "/swagger/index.html", "http method": "GET", "time": "2026-10-17T13:27:20.702324"}
+2026-10-17T16:27:20.703143	DEBUG	middleware/common.go:88	<<< обработан HTTP запрос	{"request_id": "1479f158-e08f-457b-9625-d4857fb13117", "url": "/swagger/index.html", "status_code": 200, "latency": "814.408µs"}
+2026-10-17T16:27:20.740649	DEBUG	middleware/common.go:80	>>> incoming HTTP request	{"request_id": "541b26c1-7055-4881-b2ff-a58e75f502d3", "url": "/swagger/swagger-ui-bundle.js", "http method": "GET", "time": "2026-10-17T13:27:20.740645"}
+2026-10-17T16:27:20.742705	DEBUG	middleware/common.go:88	<<< обработан HTTP запрос	{"request_id": "541b26c1-7055-4881-b2ff-a58e75f502d3", "url": "/swagger/swagger-ui-bundle.js", "status_code": 200, "latency": "2.052927ms"}
+2026-10-17T16:27:20.743427	DEBUG	middleware/common.go:80	>>> incoming HTTP request	{"request_id": "9a33bbee-144a-48e5-8654-a063ce04a24d", "url": "/swagger/swagger-ui-standalone-preset.js", "http method": "GET", "time": "2026-10-17T13:27:20.743423"}
+2026-10-17T16:27:20.744208	DEBUG	middleware/common.go:88	<<< обработан HTTP запрос	{"request_id": "9a33bbee-144a-48e5-8654-a063ce04a24d", "url": "/swagger/swagger-ui-standalone-preset.js", "status_code": 200, "latency": "781.957µs"}
+2026-10-17T16:27:20.744683	DEBUG	middleware/common.go:80	>>> incoming HTTP request	{"request_id": "de8bf327-6554-4c55-96b2-d4bfc5c268f7", "url": "/swagger/swagger-ui.css", "http method": "GET", "time": "2026-10-17T13:27:20.744680"}
+2026-10-17T16:27:20.745130	DEBUG	middleware/common.go:88	<<< обработан HTTP запрос	{"request_id": "de8bf327-6554-4c55-96b2-d4bfc5c268f7", "url": "/swagger/swagger-ui.css", "status_code": 200, "latency": "447.275µs"}
+2026-10-17T16:27:21.032717	DEBUG	middleware/common.go:80	>>> incoming HTTP request	{"request_id": "4f281590-a8f9-47dc-bb5a-e034f1650335", "url": "/swagger/doc.json", "http method": "GET", "time": "2026-10-17T13:27:21.032713"}
+2026-10-17T16:27:21.034035	DEBUG	middleware/common.go:88	<<< обработан HTTP запрос	{"request_id": "4f281590-a8f9-47dc-bb5a-e034f1650335", "url": "/swagger/doc.json", "status_code": 200, "latency": "1.317047ms"}

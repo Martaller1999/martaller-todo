@@ -1,0 +1,16 @@
+2026-10-19T18:59:04.213719	DEBUG	martallertodo/main.go:59	Часовой пояс приложения	{"zone": "UTC"}
+2026-10-19T18:59:04.213894	DEBUG	martallertodo/main.go:61	initializing postgres connection pool
+2026-10-19T18:59:04.229460	DEBUG	martallertodo/main.go:71	initializing feature	{"feature": "users"}
+2026-10-19T18:59:04.229551	DEBUG	martallertodo/main.go:76	initializing feature	{"feature": "tasks"}
+2026-10-19T18:59:04.229582	DEBUG	martallertodo/main.go:81	initializing feature	{"feature": "stats"}
+2026-10-19T18:59:04.229608	DEBUG	martallertodo/main.go:86	initializing feature	{"feature": "web"}
+2026-10-19T18:59:04.229636	DEBUG	martallertodo/main.go:91	initializing HTTP server
+2026-10-19T18:59:04.230067	WARN	server/server.go:87	start HTTP server	{"addr": ":5050"}
+2026-10-19T19:00:45.582612	DEBUG	middleware/common.go:81	>>> incoming HTTP request	{"request_id": "f83d9398-924f-4c2b-a747-a57016b5e4ac", "url": "/", "http method": "GET", "time": "2026-10-19T19:00:45.582607"}
+2026-10-19T19:00:45.583968	DEBUG	middleware/common.go:89	<<< обработан HTTP запрос	{"request_id": "f83d9398-924f-4c2b-a747-a57016b5e4ac", "url": "/", "status_code": 200, "latency": "1.356024ms"}
+2026-10-19T19:00:47.576915	DEBUG	middleware/common.go:81	>>> incoming HTTP request	{"request_id": "521814d4-6047-4208-92d7-bb14895fd6f6", "url": "/api/v1/users", "http method": "GET", "time": "2026-10-19T19:00:47.565834"}
+2026-10-19T19:00:47.595635	DEBUG	middleware/common.go:89	<<< обработан HTTP запрос	{"request_id": "521814d4-6047-4208-92d7-bb14895fd6f6", "url": "/api/v1/users", "status_code": 200, "latency": "29.798386ms"}
+2026-10-19T19:00:59.403605	DEBUG	middleware/common.go:81	>>> incoming HTTP request	{"request_id": "ae176243-8257-4abe-9ad6-e6feb4230260", "url": "/api/v1/users", "http method": "GET", "time": "2026-10-19T19:00:59.403602"}
+2026-10-19T19:00:59.404522	DEBUG	middleware/common.go:89	<<< обработан HTTP запрос	{"request_id": "ae176243-8257-4abe-9ad6-e6feb4230260", "url": "/api/v1/users", "status_code": 200, "latency": "916.592µs"}
+2026-10-19T19:11:45.416608	WARN	server/server.go:103	shutdown HTTP server...
+2026-10-19T19:11:45.417971	WARN	server/server.go:117	HTTP server stopped

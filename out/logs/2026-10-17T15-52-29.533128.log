@@ -1,0 +1,17 @@
+2026-10-17T18:52:29.533437	DEBUG	martallertodo/main.go:56	Часовой пояс приложения	{"zone": "Europe/Moscow"}
+2026-10-17T18:52:29.533713	DEBUG	martallertodo/main.go:58	initializing postgres connection pool
+2026-10-17T18:52:29.555682	DEBUG	martallertodo/main.go:68	initializing feature	{"feature": "users"}
+2026-10-17T18:52:29.555801	DEBUG	martallertodo/main.go:73	initializing feature	{"feature": "tasks"}
+2026-10-17T18:52:29.555829	DEBUG	martallertodo/main.go:78	initializing feature	{"feature": "stats"}
+2026-10-17T18:52:29.555850	DEBUG	martallertodo/main.go:83	initializing HTTP server
+2026-10-17T18:52:29.556290	WARN	server/server.go:80	start HTTP server	{"addr": ":5050"}
+2026-10-17T18:52:36.070666	DEBUG	middleware/common.go:81	>>> incoming HTTP request	{"request_id": "d894b985-40cf-4ad4-88e5-4af47f9578db", "url": "/api/v1/users", "http method": "GET", "time": "2026-10-17T15:52:36.070664"}
+2026-10-17T18:52:36.074811	DEBUG	middleware/common.go:89	<<< обработан HTTP запрос	{"request_id": "d894b985-40cf-4ad4-88e5-4af47f9578db", "url": "/api/v1/users", "status_code": 200, "latency": "4.144621ms"}
+2026-10-17T20:31:42.462857	DEBUG	middleware/common.go:81	>>> incoming HTTP request	{"request_id": "7e1a56c5-c684-4806-b127-a6d40126b5a7", "url": "/api/v1/users", "http method": "GET", "time": "2026-10-17T17:31:42.462853"}
+2026-10-17T20:31:42.477368	DEBUG	middleware/common.go:89	<<< обработан HTTP запрос	{"request_id": "7e1a56c5-c684-4806-b127-a6d40126b5a7", "url": "/api/v1/users", "status_code": 200, "latency": "14.511959ms"}
+2026-10-17T20:31:43.876849	DEBUG	middleware/common.go:81	>>> incoming HTTP request	{"request_id": "21c002d6-2b4c-401a-9684-5818747fa968", "url": "/api/v1/users", "http method": "GET", "time": "2026-10-17T17:31:43.876845"}
+2026-10-17T20:31:43.878751	DEBUG	middleware/common.go:89	<<< обработан HTTP запрос	{"request_id": "21c002d6-2b4c-401a-9684-5818747fa968", "url": "/api/v1/users", "status_code": 200, "latency": "1.894827ms"}
+2026-10-17T20:31:46.686155	DEBUG	middleware/common.go:81	>>> incoming HTTP request	{"request_id": "fecedc55-efa2-46cb-9d63-a0dbedcff705", "url": "/api/v1/users", "http method": "GET", "time": "2026-10-17T17:31:46.686151"}
+2026-10-17T20:31:46.687821	DEBUG	middleware/common.go:89	<<< обработан HTTP запрос	{"request_id": "fecedc55-efa2-46cb-9d63-a0dbedcff705", "url": "/api/v1/users", "status_code": 200, "latency": "1.666859ms"}
+2026-10-17T22:45:49.950793	WARN	server/server.go:96	shutdown HTTP server...
+2026-10-17T22:45:49.951582	WARN	server/server.go:110	HTTP server stopped

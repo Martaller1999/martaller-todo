@@ -1,0 +1,24 @@
+2026-10-15T22:34:34.831259	DEBUG	martallertodo/main.go:56	Часовой пояс приложения	{"zone": "Europe/Moscow"}
+2026-10-15T22:34:34.831538	DEBUG	martallertodo/main.go:58	initializing postgres connection pool
+2026-10-15T22:34:34.844540	DEBUG	martallertodo/main.go:68	initializing feature	{"feature": "users"}
+2026-10-15T22:34:34.844644	DEBUG	martallertodo/main.go:73	initializing feature	{"feature": "tasks"}
+2026-10-15T22:34:34.844667	DEBUG	martallertodo/main.go:78	initializing feature	{"feature": "stats"}
+2026-10-15T22:34:34.844685	DEBUG	martallertodo/main.go:83	initializing HTTP server
+2026-10-15T22:34:34.845069	WARN	server/server.go:80	start HTTP server	{"addr": ":5050"}
+2026-10-15T22:34:40.195215	DEBUG	middleware/common.go:80	>>> incoming HTTP request	{"request_id": "1b1195f6-804b-4fe0-8a7d-89f0dd5ea1ab", "url": "/swagger/index.html", "http method": "GET", "time": "2026-10-15T19:34:40.195211"}
+2026-10-15T22:34:40.196117	DEBUG	middleware/common.go:88	<<< обработан HTTP запрос	{"request_id": "1b1195f6-804b-4fe0-8a7d-89f0dd5ea1ab", "url": "/swagger/index.html", "status_code": 200, "latency": "901.975µs"}
+2026-10-15T22:34:40.240159	DEBUG	middleware/common.go:80	>>> incoming HTTP request	{"request_id": "180a3776-bd0a-47a4-87cb-408c9a9c62b8", "url": "/swagger/swagger-ui-bundle.js", "http method": "GET", "time": "2026-10-15T19:34:40.240153"}
+2026-10-15T22:34:40.242378	DEBUG	middleware/common.go:80	>>> incoming HTTP request	{"request_id": "c4711dba-9928-4d8e-bf34-074d079529cd", "url": "/swagger/swagger-ui-standalone-preset.js", "http method": "GET", "time": "2026-10-15T19:34:40.242356"}
+2026-10-15T22:34:40.242925	DEBUG	middleware/common.go:88	<<< обработан HTTP запрос	{"request_id": "180a3776-bd0a-47a4-87cb-408c9a9c62b8", "url": "/swagger/swagger-ui-bundle.js", "status_code": 200, "latency": "2.764397ms"}
+2026-10-15T22:34:40.243244	DEBUG	middleware/common.go:88	<<< обработан HTTP запрос	{"request_id": "c4711dba-9928-4d8e-bf34-074d079529cd", "url": "/swagger/swagger-ui-standalone-preset.js", "status_code": 200, "latency": "884.031µs"}
+2026-10-15T22:34:40.243709	DEBUG	middleware/common.go:80	>>> incoming HTTP request	{"request_id": "7e2ff96a-5c1e-48db-926a-5aa96ac3480c", "url": "/swagger/swagger-ui.css", "http method": "GET", "time": "2026-10-15T19:34:40.243706"}
+2026-10-15T22:34:40.244253	DEBUG	middleware/common.go:88	<<< обработан HTTP запрос	{"request_id": "7e2ff96a-5c1e-48db-926a-5aa96ac3480c", "url": "/swagger/swagger-ui.css", "status_code": 200, "latency": "542.786µs"}
+2026-10-15T22:34:40.512578	DEBUG	middleware/common.go:80	>>> incoming HTTP request	{"request_id": "9430a6f3-dd36-42e7-ab9d-e477e817dadf", "url": "/swagger/doc.json", "http method": "GET", "time": "2026-10-15T19:34:40.512573"}
+2026-10-15T22:34:40.513505	DEBUG	middleware/common.go:88	<<< обработан HTTP запрос	{"request_id": "9430a6f3-dd36-42e7-ab9d-e477e817dadf", "url": "/swagger/doc.json", "status_code": 200, "latency": "924.828µs"}
+2026-10-15T22:35:38.658408	DEBUG	middleware/common.go:80	>>> incoming HTTP request	{"request_id": "5f9c80f2-4901-4949-9d28-0d6fe9da592b", "url": "/api/v1/users/1588", "http method": "GET", "time": "2026-10-15T19:35:38.658405"}
+2026-10-15T22:35:38.662762	DEBUG	response/handler.go:68	ошибка при получении пользователя	{"request_id": "5f9c80f2-4901-4949-9d28-0d6fe9da592b", "url": "/api/v1/users/1588", "error": "получение пользователя из репозитория: user with id='1588': not found"}
+2026-10-15T22:35:38.662993	DEBUG	middleware/common.go:88	<<< обработан HTTP запрос	{"request_id": "5f9c80f2-4901-4949-9d28-0d6fe9da592b", "url": "/api/v1/users/1588", "status_code": 404, "latency": "4.587434ms"}
+2026-10-15T22:36:52.099241	DEBUG	middleware/common.go:80	>>> incoming HTTP request	{"request_id": "a4ee93f1-a5c5-4534-96bd-d37425981d2f", "url": "/api/v1/users", "http method": "POST", "time": "2026-10-15T19:36:52.099238"}
+2026-10-15T22:36:52.109364	DEBUG	middleware/common.go:88	<<< обработан HTTP запрос	{"request_id": "a4ee93f1-a5c5-4534-96bd-d37425981d2f", "url": "/api/v1/users", "status_code": 201, "latency": "10.122069ms"}
+2026-10-15T23:02:59.432863	WARN	server/server.go:96	shutdown HTTP server...
+2026-10-15T23:02:59.433136	WARN	server/server.go:110	HTTP server stopped

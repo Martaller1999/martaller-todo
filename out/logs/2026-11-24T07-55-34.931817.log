@@ -1,0 +1,10 @@
+2026-11-24T07:55:34.931935	DEBUG	martallertodo/main.go:59	Часовой пояс приложения	{"zone": "UTC"}
+2026-11-24T07:55:34.932072	DEBUG	martallertodo/main.go:61	initializing postgres connection pool
+2026-11-24T07:55:34.952750	DEBUG	martallertodo/main.go:71	initializing feature	{"feature": "users"}
+2026-11-24T07:55:34.952835	DEBUG	martallertodo/main.go:76	initializing feature	{"feature": "tasks"}
+2026-11-24T07:55:34.952842	DEBUG	martallertodo/main.go:81	initializing feature	{"feature": "stats"}
+2026-11-24T07:55:34.952848	DEBUG	martallertodo/main.go:86	initializing feature	{"feature": "web"}
+2026-11-24T07:55:34.952856	DEBUG	martallertodo/main.go:91	initializing HTTP server
+2026-11-24T07:55:34.954286	WARN	server/server.go:87	start HTTP server	{"addr": ":5050"}
+2026-11-24T20:14:48.762836	WARN	server/server.go:103	shutdown HTTP server...
+2026-11-24T20:14:48.796421	WARN	server/server.go:117	HTTP server stopped

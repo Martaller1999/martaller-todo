@@ -11,7 +11,7 @@ CREATE TABLE martallertodo.users (
     )
 );
 
-CREATE TABLE martallertodo.taks (
+CREATE TABLE martallertodo.tasks (
     id SERIAL PRIMARY KEY,
     version INTEGER NOT NULL DEFAULT 1,
     title VARCHAR(100) NOT NULL CHECK(char_length(title) BETWEEN 1 AND 100),
